@@ -6,6 +6,7 @@ import {
   DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog";
+import { TiltSurface } from "@/components/TiltSurface";
 
 type CaseStudy = {
   problem: string;
@@ -30,74 +31,81 @@ export function ProjectCaseStudy({ project }: { project: Project }) {
 
   return (
     <>
-      <article className="bg-background p-8 transition-colors hover:bg-surface">
-        <div className="flex items-start justify-between gap-4">
-          <span className="font-mono text-[10px] tracking-widest text-primary uppercase">
-            {project.category}
-          </span>
-          <span className="font-mono text-[10px] text-muted-foreground">
-            {project.metric}
-          </span>
-        </div>
-
-        <button
-          type="button"
-          onClick={() => setOpen(true)}
-          className="group mt-4 block text-left"
-        >
-          <h3 className="text-2xl font-bold tracking-tight transition-colors group-hover:text-primary">
-            {project.name}
-          </h3>
-        </button>
-
-        <ul className="mt-4 space-y-2">
-          {project.highlights.map((h) => (
-            <li key={h} className="flex gap-3 text-sm text-pretty text-muted-foreground">
-              <span className="mt-2 size-1 shrink-0 bg-primary" />
-              {h}
-            </li>
-          ))}
-        </ul>
-
-        <div className="mt-6 flex flex-wrap gap-2">
-          {project.tech.map((t) => (
-            <span
-              key={t}
-              className="border border-border px-2 py-1 font-mono text-[10px] text-faint"
-            >
-              {t}
+      <TiltSurface
+        maxTilt={3.5}
+        className="flex flex-col justify-between bg-background p-8 transition-colors hover:bg-surface"
+      >
+        <div>
+          <div className="depth-layer-sm flex items-start justify-between gap-4">
+            <span className="font-mono text-[10px] tracking-widest text-primary uppercase">
+              {project.category}
             </span>
-          ))}
-        </div>
+            <span className="font-mono text-[10px] text-muted-foreground">
+              {project.metric}
+            </span>
+          </div>
 
-        <div className="mt-6 flex flex-wrap gap-6 border-t border-border pt-4 font-mono text-[10px] tracking-widest uppercase">
           <button
             type="button"
             onClick={() => setOpen(true)}
-            className="text-primary transition-opacity hover:opacity-80"
+            className="depth-layer-sm group mt-4 block text-left"
           >
-            Read the story &rarr;
+            <h3 className="text-2xl font-bold tracking-tight transition-colors group-hover:text-primary">
+              {project.name}
+            </h3>
           </button>
-          <a
-            href={project.repo}
-            target="_blank"
-            rel="noreferrer"
-            className="transition-colors hover:text-primary"
-          >
-            View Code &rarr;
-          </a>
-          {project.demo ? (
+
+          <ul className="mt-4 space-y-2">
+            {project.highlights.map((h) => (
+              <li key={h} className="flex gap-3 text-sm text-pretty text-muted-foreground">
+                <span className="mt-2 size-1 shrink-0 bg-primary" />
+                {h}
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div>
+          <div className="mt-6 flex flex-wrap gap-2">
+            {project.tech.map((t) => (
+              <span
+                key={t}
+                className="border border-border px-2 py-1 font-mono text-[10px] text-faint"
+              >
+                {t}
+              </span>
+            ))}
+          </div>
+
+          <div className="depth-layer-sm mt-6 flex flex-wrap gap-6 border-t border-border pt-4 font-mono text-[10px] tracking-widest uppercase">
+            <button
+              type="button"
+              onClick={() => setOpen(true)}
+              className="text-primary transition-opacity hover:opacity-80"
+            >
+              Read the story &rarr;
+            </button>
             <a
-              href={project.demo}
+              href={project.repo}
               target="_blank"
               rel="noreferrer"
               className="transition-colors hover:text-primary"
             >
-              Live Demo &rarr;
+              View Code &rarr;
             </a>
-          ) : null}
+            {project.demo ? (
+              <a
+                href={project.demo}
+                target="_blank"
+                rel="noreferrer"
+                className="transition-colors hover:text-primary"
+              >
+                Live Demo &rarr;
+              </a>
+            ) : null}
+          </div>
         </div>
-      </article>
+      </TiltSurface>
 
       <Dialog open={open} onOpenChange={setOpen}>
         <DialogContent className="max-h-[85vh] overflow-y-auto border-border bg-background sm:max-w-2xl">

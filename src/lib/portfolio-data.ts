@@ -1,201 +1,256 @@
 export const PROFILE = {
   name: "Prakhar Batwal",
-  tagline: "Agentic AI · Generative AI · MLOps Engineer",
+  tagline: "AI Systems · Machine Learning · Backend · Full-Stack",
   title:
-    "AI-Focused CS Undergraduate & Agentic AI / MLOps Engineer",
+    "Engineering AI, ML & Full-Stack Solutions That Help Businesses Grow",
   summary:
-    "AI-focused CS undergraduate experienced in LLM-powered AI agents, Generative AI applications, agentic workflows, prompt engineering, RAG, structured LLM output, and end-to-end MLOps pipelines with TensorFlow, Scikit-Learn, FastAPI, Docker, and CI/CD.",
+    "I build AI, machine learning, and full-stack software solutions that help businesses cut operational costs, automate manual workflows, and scale faster—from guarded LangGraph pipelines and predictive ML APIs to real-time web platforms and transactional backends.",
   email: "prakharbatwal418@gmail.com",
   phone: "+91-7049970182",
   location: "Vadodara, India",
   links: {
-    linkedin: "https://linkedin.com/in/prakhar-batwal-a72323249",
+    linkedin: "https://www.linkedin.com/in/prakhar-batwal-a72323249/",
     github: "https://github.com/prakhar-bip",
     leetcode: "https://leetcode.com/u/Prakhar_batwal/",
   },
 };
 
 export const BIO = [
-  "I am an AI-focused Computer Science & Engineering undergraduate at Parul University, Vadodara (Aug 2023 – Apr 2027) specializing in Artificial Intelligence, LLM-powered AI agents, and end-to-end MLOps pipelines.",
-  "My expertise spans architecting multi-agent workflows, dense semantic retrieval (RAG), structured LLM reasoning, and production-grade machine learning pipelines. Combining classical ML, deep learning, and structured LLM workflows with robust MLOps practices, I build intelligent systems that remain verifiable, safe, and low-latency under real-world scale.",
+  "I am a Computer Science & Engineering undergraduate at Parul University, Vadodara (Aug 2023 – Apr 2027) focused on building practical software that delivers measurable business outcomes across AI systems, machine learning, backend architecture, and full-stack products.",
+  "Whether automating high-volume customer support without LLM latency, cutting inventory expiry waste with atomic transactional ledgers, or shipping guarded multi-agent LangGraph workflows, I engineer reliable systems designed to help teams move faster and grow sustainably.",
 ];
 
 export const CREED =
-  "Software engineering is about writing clean, auditable, maintainable, and self-documenting systems that remain reliable under real-world scale.";
+  "Great engineering is measured by the business problems it solves—clean, auditable systems that cut waste, automate bottlenecks, and stay reliable at scale.";
 
 export const EDUCATION = {
   institution: "Parul University",
   location: "Vadodara, India",
-  degree: "B.Tech in Computer Science & Engineering (AI Specialization)",
-  timeline: "Aug 2023 – Apr 2027",
+  degree: "B.Tech, Computer Science & Engineering",
+  timeline: "Aug 2023 – Apr 2027 (Expected)",
+  coursework:
+    "Data Structures & Algorithms · OOP · DBMS · Operating Systems · Computer Networks · Software Engineering",
 };
 
 export const HERO_METRICS = [
   { label: "Problem solving", value: "400+", unit: "LeetCode & CodeChef" },
-  { label: "Hackathons", value: "Top 10", unit: "out of 700+ teams (Top 1.4%)" },
-  { label: "Certifications", value: "3x", unit: "Azure AI, AWS, MongoDB" },
+  { label: "Elevate Hackathon", value: "Top 10", unit: "out of 700+ teams" },
+  { label: "Live solutions", value: "8", unit: "shipped across AI, ML & Web" },
+];
+
+export const BUSINESS_SOLUTIONS = [
+  {
+    id: "01",
+    area: "Support Automation",
+    title: "Cut Manual Ticket Volume",
+    outcome: "90.5% accuracy · 81.73% auto-handle precision · 27.44 ms latency",
+    description:
+      "Replace slow manual triage with zero-LLM ML classification, hybrid retrieval over verified resolutions, and PII-safe escalation rules that lower support overhead without hallucination risk.",
+    proof: "Customer Support Assistant",
+  },
+  {
+    id: "02",
+    area: "Engineering Velocity",
+    title: "Ship Products & Specs Faster",
+    outcome: "<10 min prompt-to-code · Resumable Redis checkpoints",
+    description:
+      "Compress weeks of early-stage scoping and boilerplate into multi-stage LangGraph workflows that generate validated specs, architecture plans, and Dockerized codebases.",
+    proof: "Sarthi & Yaduk",
+  },
+  {
+    id: "03",
+    area: "Risk & Compliance",
+    title: "Deploy AI Safely in Operations",
+    outcome: "Multi-LLM fallback · PII masking · SHA-256 audit trails",
+    description:
+      "Eliminate single-provider outages and compliance blind spots with human-in-the-loop LangGraph guardrails, prompt-injection defense, and deterministic fallback engines.",
+    proof: "Autonomous AI Risk Manager",
+  },
+  {
+    id: "04",
+    area: "Revenue & Efficiency",
+    title: "Eliminate Waste & Speed Up Apps",
+    outcome: "25% less expiry waste · 35% faster APIs · R² = 0.847 pricing",
+    description:
+      "Drive measurable margin gains through FEFO inventory ledgers with atomic transactions, indexed real-time collaboration backends, explainable pricing engines, and neural recommendations.",
+    proof: "AushadhSanchaya, CollabMind, Valuation & RecSys",
+  },
 ];
 
 export const RESUMES = [
   {
-    code: "Updated Resume (AI Specialization)",
-    title: "AI & MLOps Engineer",
-    subtext: "Agents, RAG, MLOps, TensorFlow, FastAPI",
+    code: "Tailored for AI / LLM roles",
+    title: "AI Systems Engineer",
+    subtext: "LangGraph, RAG, Multi-LLM, FastAPI, Docker",
     fileId: "prakhar-batwal-ai-resume",
-    previewUrl: "/Prakhar_Batwal_Resume.pdf",
-    downloadUrl: "/Prakhar_Batwal_Resume.pdf",
-    filename: "Prakhar_Batwal_Resume.pdf",
+    previewUrl: "/Prakhar_Batwal_AI_Resume.pdf",
+    downloadUrl: "/Prakhar_Batwal_AI_Resume.pdf",
+    filename: "Prakhar_Batwal_AI_Resume.pdf",
   },
   {
-    code: "Tailored for ML roles",
-    title: "Machine Learning & RecSys",
-    subtext: "Two-Tower models, FAISS, SHAP, Keras",
-    fileId: "1zyqveSlHIXFpcu7TsvrjUH_eHof1FggC",
-    previewUrl:
-      "https://drive.google.com/file/d/1zyqveSlHIXFpcu7TsvrjUH_eHof1FggC/preview",
-    downloadUrl:
-      "https://drive.google.com/uc?export=download&id=1zyqveSlHIXFpcu7TsvrjUH_eHof1FggC",
-    filename: "Prakhar_Batwal_ML_Resume.pdf",
+    code: "Tailored for ML & DS roles",
+    title: "ML & Data Science",
+    subtext: "scikit-learn, XGBoost, TensorFlow, FAISS, SHAP",
+    fileId: "prakhar-batwal-ml-ds-resume",
+    previewUrl: "/Prakhar_Batwal_ML_DS_Resume.pdf",
+    downloadUrl: "/Prakhar_Batwal_ML_DS_Resume.pdf",
+    filename: "Prakhar_Batwal_ML_DS_Resume.pdf",
   },
   {
-    code: "Tailored for backend roles",
-    title: "Software Engineer",
-    subtext: "FastAPI, PostgreSQL, Docker, Microservices",
-    fileId: "1A3pk7nLPo3ae0bkg60n6swYn8lS78ACL",
-    previewUrl:
-      "https://drive.google.com/file/d/1A3pk7nLPo3ae0bkg60n6swYn8lS78ACL/preview",
-    downloadUrl:
-      "https://drive.google.com/uc?export=download&id=1A3pk7nLPo3ae0bkg60n6swYn8lS78ACL",
-    filename: "Prakhar_Batwal_SWE_Resume.pdf",
+    code: "Tailored for Backend roles",
+    title: "Backend Engineer",
+    subtext: "FastAPI, Node.js, PostgreSQL, MongoDB, Redis",
+    fileId: "prakhar-batwal-backend-resume",
+    previewUrl: "/Prakhar_Batwal_Backend_Resume.pdf",
+    downloadUrl: "/Prakhar_Batwal_Backend_Resume.pdf",
+    filename: "Prakhar_Batwal_Backend_Resume.pdf",
+  },
+  {
+    code: "Tailored for Full-Stack roles",
+    title: "Full-Stack Developer",
+    subtext: "React.js, Next.js, Express.js, Socket.io, FastAPI",
+    fileId: "prakhar-batwal-fullstack-resume",
+    previewUrl: "/Prakhar_Batwal_FullStack_Resume.pdf",
+    downloadUrl: "/Prakhar_Batwal_FullStack_Resume.pdf",
+    filename: "Prakhar_Batwal_FullStack_Resume.pdf",
   },
 ];
 
 export const CAPABILITIES = [
   {
     id: "01",
-    name: "Agentic AI & LLMs",
+    name: "Multi-Agent LangGraph",
     description:
-      "Multi-agent orchestration, tool-calling, agentic workflows, MCP, and structured outputs.",
-    metricLabel: "Benchmark",
-    metric: "99.8%_RECOVERY",
-    evidence: "Saarthi",
-    tech: "LangGraph · LangChain · Gemini · Vertex AI · Nvidia NIM",
+      "Stateful multi-stage LangGraph workflows turning prompts into validated specs, codebases, and architecture plans.",
+    metricLabel: "Pipeline",
+    metric: "7_TO_11_STAGES",
+    evidence: "Sarthi & Yaduk",
+    tech: "LangGraph · FastAPI · Pydantic · Gemini · NVIDIA NIM",
   },
   {
     id: "02",
-    name: "Hybrid Support Agent",
+    name: "Guarded AI & Compliance",
     description:
-      "Hybrid AI pipeline combining classical ML, FAISS vector search, and Gemini with strict safety rules.",
-    metricLabel: "Accuracy / Macro F1",
-    metric: "90.5% / 91.05%",
-    evidence: "Customer Support Agent",
-    tech: "Python · Scikit-Learn · FAISS · Gemini 2.5 Flash · Pydantic",
+      "Human-in-the-loop LLM gateways with multi-provider fallback, PII masking, prompt-injection checks, and SHA-256 audit trails.",
+    metricLabel: "Workflow",
+    metric: "7_NODE_GUARDED",
+    evidence: "AI Risk Manager",
+    tech: "NVIDIA NIM · Groq · ChromaDB · FAISS · SQLAlchemy",
   },
   {
     id: "03",
+    name: "Core ML Triage & NLP",
+    description:
+      "Zero-LLM intent classification, hybrid TF-IDF + SVD retrieval, calibrated escalation, and PII scrubbing.",
+    metricLabel: "Accuracy / F1",
+    metric: "90.5% / 91.27%",
+    evidence: "Customer Support ML",
+    tech: "Python · scikit-learn · SciPy · TruncatedSVD · pytest",
+  },
+  {
+    id: "04",
     name: "Neural Search & RecSys",
     description:
-      "Two-Tower neural network mapping 200K+ ratings into a 64-D embedding space with FAISS ANN.",
+      "Two-Tower collaborative filtering over 200K+ ratings paired with FAISS IndexFlatIP C++/SIMD vector search.",
     metricLabel: "Hit Rate@10",
-    metric: "25.2%",
+    metric: "25.2% / 95%_FASTER",
     evidence: "Goodreads RecSys",
     tech: "TensorFlow · Keras · FAISS · SentenceTransformers · FastAPI",
   },
   {
-    id: "04",
+    id: "05",
     name: "Explainable ML",
     description:
-      "VotingRegressor ensemble combining XGBoost and LightGBM with per-feature SHAP attributions.",
-    metricLabel: "R² Score",
-    metric: "0.847",
+      "XGBoost + LightGBM VotingRegressor with geospatial KMeans clustering and per-feature SHAP USD attributions.",
+    metricLabel: "R² / Latency",
+    metric: "0.847 / <50MS",
     evidence: "Valuation Engine",
-    tech: "Python · XGBoost · LightGBM · SHAP · Scikit-Learn · Docker",
-  },
-  {
-    id: "05",
-    name: "NLP & Linguistic Bias",
-    description:
-      "Dual-output credibility and 5-class bias classifier with NLTK VADER and token-level Gemini API.",
-    metricLabel: "Regressions",
-    metric: "ZERO_DEFECT",
-    evidence: "TruthLens",
-    tech: "Python · Scikit-Learn · TF-IDF · NLTK · Gemini API · pytest",
+    tech: "XGBoost · LightGBM · SHAP · SQLite · FastAPI · Docker",
   },
   {
     id: "06",
-    name: "MLOps & CI/CD",
+    name: "Real-Time Full-Stack",
     description:
-      "Hermetic container builds, automated model tracking, data drift monitoring, and GitHub Actions CI.",
-    metricLabel: "Deployment",
-    metric: "SUB_50MS",
-    evidence: "MLOps Pipelines",
-    tech: "MLflow · DagsHub · Docker · GitHub Actions · Cloud Run",
+      "Live collaborative whiteboards and team messaging with room-scoped Socket.io, compound indexes, and Redis caching.",
+    metricLabel: "Latency Cut",
+    metric: "35%_FASTER_API",
+    evidence: "CollabMind",
+    tech: "React.js · Node.js · Express.js · Socket.io · MongoDB · Redis",
   },
   {
     id: "07",
-    name: "Dense Semantic Retrieval",
+    name: "Transactional Backends",
     description:
-      "Sub-millisecond semantic search over 12K+ dialogue embeddings with 81% Hit@3 and O(log N) ANN.",
-    metricLabel: "Recall",
-    metric: "81%_HIT@3",
-    evidence: "FAISS Vector Search",
-    tech: "FAISS · SentenceTransformers · NumPy · Python",
+      "Atomic MongoDB Session transactions, FEFO batch allocation, purchase-order validation, and hierarchical JWT/OAuth RBAC.",
+    metricLabel: "Expiry Waste",
+    metric: "25%_REDUCTION",
+    evidence: "AushadhSanchaya",
+    tech: "Node.js · Express.js · MongoDB · Passport.js · JWT · RBAC",
   },
   {
     id: "08",
-    name: "High-Performance APIs",
+    name: "Containerized CI/CD",
     description:
-      "Asynchronous REST APIs with Pydantic v2 validation, SQLAlchemy ORM, and PostgreSQL persistence.",
-    metricLabel: "Latency",
-    metric: "<10MS_OVERHEAD",
-    evidence: "Backend Architecture",
-    tech: "FastAPI · PostgreSQL · Docker · JWT · Python",
+      "Dockerized frontend/backend stacks, strict Pydantic contracts, automated pytest regression suites, and GitHub Actions CI.",
+    metricLabel: "Reliability",
+    metric: "DOCKER_+_PYTEST",
+    evidence: "All 8 Live Systems",
+    tech: "Docker · GitHub Actions · pytest · Postman · Git",
   },
 ];
 
 export const SAARTHI = {
-  name: "Saarthi",
-  subtitle: "AI Project Discovery & Architecture Platform (Hack2Skill Top 10)",
+  name: "Sarthi",
+  subtitle: "Multi-Step AI Code Generation Platform",
   description:
-    "End-to-end AI platform for project discovery, feasibility analysis, architecture blueprinting, and runnable codebase generation. Features automated Repo Forge export via GitHub API with transactional Git commits and resilient JSON auto-repair for streaming LLM outputs with 99.8% recovery.",
+    "Full-stack Next.js and async FastAPI platform running a 7-stage LangGraph workflow that converts natural-language prompts into structured specs, scaffolded code files, and validation checks in under 10 minutes—persisting workflow state in Redis and versioning generated artifacts in MongoDB Atlas.",
   tech: [
-    "React 19",
-    "TypeScript",
-    "FastAPI",
+    "Next.js",
     "Python",
-    "PostgreSQL",
+    "FastAPI",
+    "LangGraph",
+    "Redis",
+    "MongoDB Atlas",
+    "Gemini LLMs",
     "Docker",
-    "Nvidia NIM",
-    "SQLAlchemy",
-    "Pydantic v2",
   ],
   repo: "https://github.com/prakhar-bip/Saarthi",
-  demo: "https://sarthi-gtu3eysx6q-uc.a.run.app",
+  demo: "https://saarthi-phi-six.vercel.app/",
   steps: [
     {
       id: "01",
-      name: "Discovery & Feasibility",
-      description: "Natural language requirement ingestion and feasibility scoring.",
+      name: "Prompt Intake",
+      description: "Captures natural-language requirements and project constraints.",
     },
     {
       id: "02",
-      name: "Architecture Blueprint",
-      description: "Interactive system diagrams, API contracts, and schema design.",
+      name: "Spec Synthesis",
+      description: "Compiles requirements into structured technical specifications.",
     },
     {
       id: "03",
-      name: "Database Architect",
-      description: "PostgreSQL schema mapping and relational index optimization.",
+      name: "Architecture Plan",
+      description: "Maps modules, routes, data models, and dependency boundaries.",
     },
     {
       id: "04",
-      name: "Codebase Generation",
-      description: "Full-stack FastAPI backend and React 19 type-safe frontend.",
+      name: "File Scaffolding",
+      description: "Generates runnable frontend and backend code files stage by stage.",
     },
     {
       id: "05",
-      name: "Repo Forge & Auto-Repair",
-      description: "GitHub API commit transactions with 99.8% streaming JSON recovery.",
+      name: "Redis Checkpoints",
+      description: "Persists live graph state for pause, inspection, and resume.",
+    },
+    {
+      id: "06",
+      name: "Validation Checks",
+      description: "Verifies generated outputs and catches structural issues early.",
+    },
+    {
+      id: "07",
+      name: "Atlas Versioning",
+      description: "Stores versioned artifacts in MongoDB Atlas with Dockerized delivery.",
     },
   ],
 };
@@ -207,129 +262,199 @@ export type SkillCategory = {
 
 export const SKILL_CATEGORIES: SkillCategory[] = [
   {
-    title: "Agentic AI & LLMs",
+    title: "AI Systems & LLMs",
     skills: [
-      { name: "Multi-Agent Systems", level: 95, metric: "LangGraph orchestration" },
-      { name: "Google Gemini & Vertex AI", level: 94, metric: "Structured generation" },
-      { name: "RAG & Embeddings", level: 92, metric: "Dense vector retrieval" },
-      { name: "Tool-Calling & MCP", level: 90, metric: "Agentic workflows" },
-      { name: "Prompt Engineering", level: 92, metric: "Few-shot & guardrails" },
-      { name: "Nvidia NIM & Azure AI", level: 88, metric: "Inference optimization" },
+      { name: "LangGraph & Multi-Agent", level: 95, metric: "7 & 11-stage graphs" },
+      { name: "RAG & Vector Search", level: 93, metric: "FAISS & ChromaDB" },
+      { name: "Gemini, NVIDIA NIM & Groq", level: 92, metric: "Multi-LLM fallback" },
+      { name: "Prompt & Structured Output", level: 92, metric: "Pydantic v2 schemas" },
+      { name: "Guardrails & Audit Trails", level: 90, metric: "PII & SHA-256 logs" },
+      { name: "SentenceTransformers", level: 90, metric: "Dense embeddings" },
     ],
   },
   {
-    title: "ML & Data",
+    title: "Machine Learning & DS",
     skills: [
-      { name: "Scikit-Learn", level: 94, metric: "90.5% intent accuracy" },
-      { name: "TensorFlow & Keras", level: 88, metric: "Two-Tower RecSys" },
-      { name: "FAISS Vector Search", level: 92, metric: "81% Hit@3 over 12K+" },
-      { name: "XGBoost & LightGBM", level: 90, metric: "R² = 0.847 ensemble" },
-      { name: "SHAP Explainability", level: 88, metric: "Feature attributions" },
-      { name: "SentenceTransformers", level: 90, metric: "Dense representation" },
+      { name: "scikit-learn & SciPy", level: 94, metric: "90.5% / 91.27% F1" },
+      { name: "XGBoost & LightGBM", level: 91, metric: "R² = 0.847 ensemble" },
+      { name: "TensorFlow & Keras", level: 89, metric: "Two-Tower RecSys" },
+      { name: "FAISS IndexFlatIP", level: 92, metric: "C++/SIMD retrieval" },
+      { name: "SHAP & KMeans", level: 89, metric: "TreeExplainer USD" },
+      { name: "TF-IDF, TruncatedSVD & Joblib", level: 91, metric: "91.50% Hit@5 index" },
     ],
   },
   {
-    title: "MLOps & Deployment",
+    title: "Backend & Full-Stack",
     skills: [
-      { name: "FastAPI & REST APIs", level: 95, metric: "Async sub-50ms inference" },
-      { name: "Docker & Cloud Run", level: 92, metric: "Hermetic containerization" },
-      { name: "GitHub Actions CI/CD", level: 90, metric: "Automated test suites" },
-      { name: "MLflow & DagsHub", level: 88, metric: "Model registry & drift" },
-      { name: "Pydantic v2", level: 94, metric: "Type-safe schemas" },
-      { name: "Linux & Shell", level: 88, metric: "System automation" },
+      { name: "FastAPI & Pydantic", level: 95, metric: "Async sub-50ms APIs" },
+      { name: "Node.js & Express.js", level: 92, metric: "REST & real-time APIs" },
+      { name: "React.js & Next.js", level: 91, metric: "Full-stack web apps" },
+      { name: "Socket.io & Caching", level: 90, metric: "35% latency cut" },
+      { name: "JWT, RBAC & Passport.js", level: 91, metric: "15+ secured routes" },
+      { name: "SQLAlchemy ORM", level: 89, metric: "Typed DB persistence" },
     ],
   },
   {
-    title: "Languages & Tools",
+    title: "Languages, DBs & Ops",
     skills: [
-      { name: "Python", level: 96, metric: "Core engineering runtime" },
-      { name: "TypeScript & React 19", level: 90, metric: "Type-safe UI systems" },
-      { name: "SQL (PostgreSQL / MySQL)", level: 88, metric: "Relational persistence" },
-      { name: "MongoDB & Redis", level: 86, metric: "Document & cache layers" },
-      { name: "pytest", level: 92, metric: "Zero regression testing" },
-      { name: "Git & GitHub API", level: 92, metric: "Automated repo forge" },
+      { name: "Python", level: 96, metric: "AI, ML & FastAPI" },
+      { name: "JavaScript (ES6+)", level: 92, metric: "React, Next & Node" },
+      { name: "SQL (PostgreSQL / MySQL)", level: 90, metric: "Relational schemas" },
+      { name: "MongoDB & Redis", level: 91, metric: "Transactions & state" },
+      { name: "Docker & GitHub Actions", level: 92, metric: "Reproducible CI/CD" },
+      { name: "pytest, Postman & Git", level: 93, metric: "Regression testing" },
     ],
   },
 ];
 
 export const PROJECTS = [
   {
-    name: "Enterprise Hybrid Customer Support & Escalation Agent (@AmazonHelp)",
+    name: "Autonomous AI Risk Manager — Guarded Compliance & Operations Platform",
+    track: "AI",
     caseStudy: {
       problem:
-        "Customer support teams face overwhelming ticket volumes where generic LLM chatbots hallucinate policies, while classical rule systems lack contextual empathy and natural language reasoning.",
+        "Enterprise risk and compliance workflows cannot rely on unguarded single-provider LLMs that leak PII, fail silently during API outages, or lack verifiable audit trails.",
       story:
-        "I engineered an end-to-end hybrid AI agent pipeline trained on real-world customer support dialogues. Incoming queries pass through high-speed TF-IDF and Multinomial Logistic Regression intent classification (90.5% accuracy), followed by dense semantic retrieval via FAISS over 12,000+ historical resolution precedents. A deterministic 7-rule escalation policy decides whether to autonomously handle the query with Gemini 2.5 Flash under Pydantic JSON schema constraints or trigger an empathetic, confidential human handoff protecting customer PII.",
+        "I architected a human-in-the-loop LangGraph workflow with 7 modular nodes covering intake, privacy filtering, vector retrieval, risk scoring, validation, simulation, and policy checks. To guarantee uptime, I engineered a fault-tolerant multi-LLM gateway that routes primary inference to NVIDIA NIM with automatic Groq fallback and a deterministic rule engine when model APIs fail.",
       role:
-        "Sole ML & AI Engineer — intent classification pipeline, FAISS indexing, escalation routing policy calibration, Pydantic guardrails, and automated evaluation on a 200-case quarantined golden benchmark.",
+        "Sole AI & Backend Engineer — LangGraph state machine design, multi-LLM gateway, ChromaDB/FAISS retrieval, PII masking, prompt-injection checks, and SHA-256 audit logging.",
       outcome:
-        "Safely automated 45.5% of inquiries with 4.70/5.00 safety and zero hallucinations, achieved 81% Hit@3 on historical retrieval, and ensured 100% test coverage across all pipeline stages with pytest.",
+        "Delivered a guarded compliance platform with human-review escalation thresholds and tamper-evident SHA-256 audit trails (Pydantic v2 + SQLAlchemy), verified via pytest and Docker CI/CD.",
     },
-    category: "Agentic AI & RAG",
-    repo: "https://github.com/prakhar-bip/Customer_Support_Assisstant",
-    demo: null,
+    category: "Agentic AI & Compliance",
+    repo: "https://github.com/prakhar-bip/AI-Risk-Manager",
+    demo: "https://ai-risk-manager-did3.onrender.com/",
     tech: [
       "Python",
-      "Scikit-Learn",
-      "SentenceTransformers",
+      "FastAPI",
+      "LangGraph",
+      "NVIDIA NIM",
+      "Groq",
+      "ChromaDB",
       "FAISS",
-      "Gemini 2.5 Flash",
-      "Pydantic",
+      "SQLAlchemy",
+      "Docker",
       "pytest",
     ],
-    metric: "90.5%_ACC / 81%_HIT@3",
+    metric: "7_NODES / MULTI_LLM_FALLBACK",
     highlights: [
-      "Architected a hybrid AI agent pipeline combining classical ML, dense semantic retrieval (RAG), safety guardrails, and LLM generation.",
-      "Trained TF-IDF + Logistic Regression intent classifier achieving 90.5% accuracy and 91.05% Macro F1; built FAISS retrieval over 12K+ dialogues with 81% Hit@3.",
-      "Integrated Gemini 2.5 Flash with Pydantic structured JSON and negative policy constraints, achieving 4.70/5.00 safety with zero hallucinations; automated 45.5% of inquiries.",
+      "Human-in-the-loop 7-node LangGraph workflow covering intake, privacy filtering, retrieval, risk scoring, validation, simulation, and policy checks.",
+      "Fault-tolerant multi-LLM gateway routing NVIDIA NIM → Groq fallback → deterministic rule engine with PII masking and SHA-256 audit trails.",
     ],
   },
   {
-    name: "Sarthi – AI Project Discovery & Architecture Platform (Hack2Skill)",
+    name: "Sarthi — Multi-Step AI Code Generation Platform",
+    track: "AI",
     caseStudy: {
       problem:
-        "Hackathon teams and founders spend days translating initial ideas into architectural blueprints, database models, and production boilerplates.",
+        "Turning a natural-language product idea into structured specs, scaffolded codebases, and validated checks typically takes hours of manual setup, and long LLM runs break if state cannot be resumed.",
       story:
-        "I designed and deployed Saarthi, an autonomous AI co-founder workspace. It evaluates project feasibility, drafts architecture diagrams, generates structured database schemas, and streams runnable full-stack codebases. To overcome frequent truncation and schema breakages during LLM streaming, I developed a custom resilient JSON auto-repair engine that recovers malformed outputs in 99.8% of cases, then commits directly into newly created GitHub repositories via automated Git transactions.",
+        "I built a full-stack Next.js and async FastAPI platform powered by a 7-stage LangGraph workflow that turns prompts into structured specs, scaffolded files, and validation checks in under 10 minutes. Workflow state is persisted in Redis while generated artifacts are versioned in MongoDB Atlas across checkpoints so runs can be inspected, debugged, and resumed without restarting.",
       role:
-        "Core AI & Backend Architect — multi-agent orchestration, streaming auto-repair engine, FastAPI backend, PostgreSQL schemas, and GitHub Repo Forge integration.",
+        "Full-Stack & AI Engineer — 7-stage LangGraph orchestration, async FastAPI backend, Next.js frontend, Redis checkpointing, MongoDB Atlas artifact versioning, and Docker packaging.",
       outcome:
-        "Awarded Top 10 finish among 700+ teams (Top 1.4%) at the Elevate Hackathon (Hack2Skill), delivering turnkey repositories within minutes.",
+        "Delivered reproducible end-to-end code generation in under 10 minutes with resumable checkpoints and consistent cross-environment Docker deployment.",
     },
     category: "Agentic AI & Full-Stack",
     repo: "https://github.com/prakhar-bip/Saarthi",
-    demo: "https://sarthi-gtu3eysx6q-uc.a.run.app",
+    demo: "https://saarthi-phi-six.vercel.app/",
     tech: [
-      "React 19",
-      "TypeScript",
-      "FastAPI",
+      "Next.js",
       "Python",
-      "PostgreSQL",
+      "FastAPI",
+      "LangGraph",
+      "Redis",
+      "MongoDB Atlas",
+      "Gemini LLMs",
       "Docker",
-      "Nvidia NIM",
     ],
-    metric: "TOP_10 / 700+_TEAMS",
+    metric: "7_STAGES / <10_MIN",
     highlights: [
-      "Built an end-to-end AI platform for project discovery, feasibility analysis, architecture blueprinting, and runnable codebase generation.",
-      "Engineered FastAPI backend with SQLAlchemy, Pydantic v2, JWT auth, and async REST APIs backed by PostgreSQL; React 19 frontend with type-safe routing.",
-      "Developed automated Repo Forge export via GitHub API with transactional Git commits; built resilient JSON auto-repair for streaming LLM outputs with 99.8% recovery.",
+      "7-stage LangGraph + async FastAPI pipeline turning prompts into structured specs, scaffolded code files, and validation checks in under 10 minutes.",
+      "Persists workflow state in Redis and versions artifacts in MongoDB Atlas across checkpoints, containerized with Docker.",
     ],
   },
   {
-    name: "Goodreads Recommendation System – Neural Search & Two-Tower Engine",
+    name: "Yaduk — AI Project Discovery & Architecture Engine",
+    track: "AI",
     caseStudy: {
       problem:
-        "Massive catalog recommendations often suffer from severe latency and poor personalization when relying on brute-force distance calculations across high-dimensional user-item pairs.",
+        "Builders and teams struggle to objectively evaluate whether a project idea matches their skills, timeline, and feasibility before writing code.",
       story:
-        "I architected a deep learning Two-Tower recommendation system on 200,000+ ratings. The user and item towers map sparse user histories and rich book metadata into a shared 64-dimensional latent space. For online inference, brute-force search was replaced with a FAISS Approximate Nearest Neighbor (ANN) index, turning linear scans into O(log N) lookups.",
+        "I built a decision-support platform powered by an 11-step LangGraph pipeline backed by async FastAPI and PostgreSQL. Every stage enforces strict Pydantic scoring schemas across skill fit, feasibility, timeline, and value, with multi-provider routing across Groq and NVIDIA NIM so architecture plans remain consistent, validated, and auditable.",
       role:
-        "Solo Machine Learning Engineer — model architecture, vectorization optimizations, FAISS index tuning, and containerized FastAPI inference.",
+        "AI & Backend Architect — 11-step LangGraph pipeline, Pydantic request/response contracts, Groq/NVIDIA NIM routing, PostgreSQL persistence, Dockerization, and pytest suites.",
       outcome:
-        "Achieved Hit Rate@10 of 25.2% and MRR of 0.1078, slashed CPU preprocessing time by 95%, and enabled real-time sub-millisecond candidate retrieval.",
+        "Produced deterministic, schema-validated technical architecture plans with containerized services and automated pytest checks catching endpoint regressions.",
+    },
+    category: "AI Systems & Backend",
+    repo: "https://github.com/prakhar-bip/Yaduk",
+    demo: "https://yaduk.vercel.app/",
+    tech: [
+      "Python",
+      "LangGraph",
+      "FastAPI",
+      "PostgreSQL",
+      "Pydantic",
+      "Groq",
+      "NVIDIA NIM",
+      "Docker",
+      "pytest",
+    ],
+    metric: "11_STEP_PIPELINE / STRICT_SCHEMAS",
+    highlights: [
+      "11-step LangGraph decision-support pipeline evaluating skill fit, feasibility, timeline, and value to generate structured architecture plans.",
+      "Strict Pydantic scoring schemas, Groq + NVIDIA NIM routing, async FastAPI + PostgreSQL, Docker, and automated pytest checks.",
+    ],
+  },
+  {
+    name: "Customer Support Assistant — Core ML Triage, Retrieval & Escalation Engine",
+    track: "ML",
+    caseStudy: {
+      problem:
+        "High-volume support queues need fast, deterministic triage and safe routing without LLM latency, hallucination risk, or customer PII exposure.",
+      story:
+        "I engineered a zero-LLM support triage pipeline on @AmazonHelp conversations across 10 intents using TF-IDF and balanced LogisticRegression, paired with a hybrid retrieval index over 12,000 verified resolutions (TF-IDF FeatureUnion + 128-D TruncatedSVD cosine search). An escalation classifier with calibrated thresholds, 7 safety regex gates, and PII scrubbing decides when to auto-handle versus escalate.",
+      role:
+        "Solo Machine Learning Engineer — intent classification, hybrid retrieval indexing, calibrated escalation modeling, PII scrubbing, FastAPI serving, and 28 pytest verification tests.",
+      outcome:
+        "Achieved 90.50% accuracy and 91.27% Macro F1 on a quarantined 200-case Golden Set, 91.50% Hit@5 (0.7844 MRR) in a 21.61 MB .joblib artifact, and raised routing accuracy from 47.50% to 66.50% (81.73% auto-handle precision, zero PII leakage, 27.44 ms avg latency).",
+    },
+    category: "Core ML & NLP",
+    repo: "https://github.com/prakhar-bip/Customer_Support_Assisstant",
+    demo: "https://core-ml-customer-support-assistant.onrender.com/",
+    tech: [
+      "Python",
+      "scikit-learn",
+      "SciPy",
+      "NumPy",
+      "FastAPI",
+      "Pydantic",
+      "Joblib",
+      "pytest",
+    ],
+    metric: "90.5%_ACC / 91.5%_HIT@5",
+    highlights: [
+      "Zero-LLM 10-intent triage pipeline (90.50% accuracy, 91.27% Macro F1) + hybrid 12K-resolution retrieval index (91.50% Hit@5, 0.7844 MRR).",
+      "Calibrated escalation classifier (0.7814 ROC-AUC), 7 safety regex gates, zero-leak PII scrubbing, 27.44 ms latency, 81.73% auto-handle precision.",
+    ],
+  },
+  {
+    name: "Goodreads Recommendation System — Neural Search & Two-Tower Engine",
+    track: "ML",
+    caseStudy: {
+      problem:
+        "Catalog recommendation pipelines slow down dramatically when scoring user-item pairs in Python loops or redundantly embedding repeated transaction rows.",
+      story:
+        "I trained a two-tower collaborative filtering network on 200K+ ratings projecting users and items into a shared 64-D latent space, and indexed SentenceTransformers item embeddings in FAISS IndexFlatIP for vectorized exact inner-product semantic retrieval using optimized C++/SIMD similarity search. Refactoring vectorization to embed unique catalog items once instead of per transaction row slashed CPU preprocessing time.",
+      role:
+        "Solo Machine Learning Engineer — Two-Tower TensorFlow/Keras modeling, FAISS IndexFlatIP semantic search, vectorization refactoring, and Dockerized async FastAPI deployment with GitHub Actions CI.",
+      outcome:
+        "Reached 25.2% Hit Rate@10 and 0.1078 MRR while cutting CPU preprocessing time by 95% and serving recommendations over async FastAPI.",
     },
     category: "Deep Learning & RecSys",
     repo: "https://github.com/prakhar-bip/goodreads-recommendation-system",
-    demo: null,
+    demo: "https://goodreads-book-recommender.onrender.com/",
     tech: [
       "Python",
       "TensorFlow/Keras",
@@ -337,155 +462,137 @@ export const PROJECTS = [
       "SentenceTransformers",
       "FastAPI",
       "Docker",
+      "GitHub Actions",
     ],
-    metric: "HR@10_25.2% / MRR_0.1078",
+    metric: "HR@10_25.2% / 95%_FASTER_CPU",
     highlights: [
-      "Trained a two-tower neural network on 200K+ ratings using TensorFlow/Keras, projecting users/items into a 64-D embedding space.",
-      "Achieved Hit Rate@10 of 25.2% and MRR of 0.1078; replaced brute-force with FAISS ANN index cutting retrieval to O(log N).",
-      "Reduced CPU preprocessing by 95% via optimized vectorization; deployed async FastAPI + Docker with GitHub Actions CI.",
+      "Two-tower collaborative filtering network on 200K+ ratings (25.2% Hit Rate@10, 0.1078 MRR) with FAISS IndexFlatIP C++/SIMD search.",
+      "Unique-item vectorization cut CPU preprocessing time by 95%; served via Dockerized async FastAPI with GitHub Actions CI.",
     ],
   },
   {
-    name: "Real Estate Valuation Engine – Ensemble Modeling & SHAP Interpreter",
+    name: "Real Estate Valuation Engine — Ensemble Modeling & SHAP Interpreter",
+    track: "ML",
     caseStudy: {
       problem:
-        "Property valuation models frequently face rejection by end-users and regulatory bodies because predictions are opaque black boxes lacking clear attribution.",
+        "Property valuation models frequently face skepticism from buyers and stakeholders when predictions are opaque black boxes with no dollar-level explanation.",
       story:
-        "I developed an ensemble valuation engine utilizing a VotingRegressor of tuned XGBoost and LightGBM models enriched with geospatial coordinates and KMeans clustering. To make every price estimate actionable and transparent, TreeSHAP was integrated to calculate exact dollar contributions for each feature (square footage, location cluster, build age) directly inside the API response.",
+        "I trained a VotingRegressor ensemble combining XGBoost and LightGBM with custom geospatial features and KMeans neighborhood clustering on regional housing data. Every async FastAPI response appends per-feature SHAP USD contributions via TreeExplainer and logs predictions with top drivers to SQLite for drift monitoring and CI/CD regression checks.",
       role:
-        "Solo Machine Learning Engineer — feature engineering, hyperparameter optimization, SHAP interpretability integration, and automated CI/CD testing.",
+        "Solo Machine Learning Engineer — geospatial feature engineering, ensemble modeling, TreeExplainer SHAP integration, SQLite telemetry logging, and Dockerized FastAPI serving.",
       outcome:
-        "Delivered high predictive performance with R² = 0.847, sub-50ms inference via Dockerized FastAPI, and full transparency for every predicted price.",
+        "Achieved R² = 0.847 with sub-50 ms prediction latency under concurrent test load and full per-feature dollar explainability on every response.",
     },
     category: "Ensemble ML & Explainable AI",
     repo: "https://github.com/prakhar-bip/real-estate-valuation-engine",
-    demo: null,
+    demo: "https://real-estate-valuation-engine.onrender.com/",
     tech: [
       "Python",
       "XGBoost",
       "LightGBM",
       "SHAP",
-      "Scikit-Learn",
+      "scikit-learn",
       "FastAPI",
+      "SQLite",
       "Docker",
     ],
     metric: "R²_0.847 / SUB_50MS",
     highlights: [
-      "Achieved R² = 0.847 with VotingRegressor (XGBoost + LightGBM) augmented by geospatial features and KMeans clustering; delivered sub-50 ms inference via Dockerized async FastAPI.",
-      "Appended per-feature SHAP contributions to every API response for explainability; SQLite persistence for drift monitoring with CI/CD tests.",
+      "XGBoost + LightGBM VotingRegressor with geospatial KMeans clustering (R² = 0.847) delivering sub-50 ms async FastAPI inference.",
+      "Per-feature SHAP USD contributions (TreeExplainer) on every response with SQLite drift logging and CI/CD regression checks.",
     ],
   },
   {
-    name: "TruthLens – AI News Credibility & Bias Analyzer",
+    name: "CollabMind — Real-Time Collaborative Workspace",
+    track: "Web",
     caseStudy: {
       problem:
-        "Digital readers are flooded with biased reporting and fabricated stories, with no rapid way to break down specific loaded language or political slant.",
+        "Collaborative whiteboards and team workspaces degrade quickly when full canvas snapshots bloat storage and unindexed queries stall dashboard loads.",
       story:
-        "I engineered TruthLens to provide multi-dimensional article analysis. The engine runs a dual-output classifier that evaluates overall credibility and categorizes political bias into 5 classes. This is paired with NLTK VADER sentiment analysis and asynchronous Gemini API reasoning to highlight loaded keywords, stylistic tone, and phrase-level bias.",
+        "I developed a real-time collaborative whiteboard and team messaging web app using React.js, Node.js, Express.js, and room-scoped Socket.io events for live multi-user sync. By profiling slow endpoints, adding MongoDB compound indexes, introducing Redis read-through caching, and switching to delta-based version history, I significantly reduced both API latency and saved payload size.",
       role:
-        "Full-Stack NLP Developer — text preprocessing pipeline, classifier training, Gemini API prompt engineering, and interactive heatmap dashboard.",
+        "Full-Stack & Backend Engineer — room-scoped Socket.io sync, MongoDB indexing, Redis read-through caching, delta version history, and JWT/RBAC route protection.",
       outcome:
-        "Provided instant credibility ratings and linguistic bias heatmaps with zero test regressions across a comprehensive pytest validation suite.",
+        "Cut dashboard API latency by 35% in local benchmarks, reduced saved history payload size by ~50% versus full snapshots, and secured 15+ REST endpoints with JWT authentication and RBAC.",
     },
-    category: "NLP & Generative AI",
-    repo: "https://github.com/prakhar-bip/TruthLens",
-    demo: null,
+    category: "Real-Time Full-Stack",
+    repo: "https://github.com/Siddharth4629/--collabmind_ai",
+    demo: "https://collabmind-frontend.onrender.com/",
     tech: [
-      "Python",
-      "Scikit-Learn",
-      "TF-IDF",
-      "NLTK",
-      "Gemini API",
-      "FastAPI",
-      "pytest",
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Redis",
+      "Socket.io",
+      "REST APIs",
     ],
-    metric: "DUAL_OUTPUT_CLF / ZERO_REGRESSION",
+    metric: "35%_LATENCY_CUT / ~50%_SMALLER",
     highlights: [
-      "Trained dual-output classifier (credibility + 5-class bias) with TF-IDF and grid-search sweeps, optimizing F1 on imbalanced news corpora.",
-      "Layered NLTK VADER sentiment and async Gemini API calls for LLM-powered token-level linguistic bias breakdowns alongside confidence scores.",
-      "Built JS/HTML5 dashboard with bias charts and confidence heatmaps; enforced zero regressions via full pytest suite with modular layout.",
-    ],
-  },
-  {
-    name: "High Throughput Notification Engine",
-    caseStudy: {
-      problem:
-        "Teams were losing critical alerts because a single burst of traffic could overwhelm the sender and drop messages.",
-      story:
-        "I designed a queue-first pipeline where every notification is an event. High-priority alerts get their own lane, retries back off gracefully, and anything that still fails lands in a holding queue so nothing disappears silently.",
-      role:
-        "Sole designer and backend developer — architecture, Kafka topics, Redis rate limiting, and the recovery flow.",
-      outcome:
-        "Notifications now stay reliable under heavy load, with sub-50ms lookups and a clear paper trail for every failed message.",
-    },
-    category: "Distributed Systems",
-    repo: "https://github.com/prakhar-bip/Notification_Engine",
-    demo: null,
-    tech: ["Java 17", "Spring Boot", "Kafka", "Redis", "MySQL", "Docker"],
-    metric: "SUB_50MS_LOOKUP",
-    highlights: [
-      "Priority event queues via Kafka with distributed rate limiting.",
-      "Dead Letter Queue (DLQ) & exponential backoff recovery.",
+      "Real-time whiteboard & messaging with room-scoped Socket.io; cut dashboard API latency by 35% via MongoDB compound indexes and Redis caching.",
+      "Delta version history reduced saved payload size by ~50% vs. full snapshots; secured 15+ REST routes with JWT auth and RBAC.",
     ],
   },
   {
-    name: "Network Security Pipeline",
+    name: "AushadhSanchaya — Clinical Ledger & Supply Chain Inventory System",
+    track: "Web",
     caseStudy: {
       problem:
-        "Security models quietly go stale as attack patterns change, and nobody notices until they miss a threat.",
+        "Clinical pharmacies suffer from medicine expiry waste and partial-write inventory corruption when concurrent stock updates lack atomic transactions and strict access control.",
       story:
-        "I set up a pipeline that watches incoming data for shifts, retrains the model automatically when things drift, and keeps a versioned record of every experiment so results stay reproducible.",
+        "I built a full-stack clinical inventory platform with React.js, Node.js, Express.js, and MongoDB featuring a FEFO (First-Expired, First-Out) batch-allocation engine that routes stock picks to the nearest expiry date. Multi-item inventory updates run inside atomic MongoDB Session transactions (commit/rollback) to prevent partial writes, protected by purchase-order intake validation and hierarchical RBAC.",
       role:
-        "Solo project — pipeline automation, drift monitoring, and experiment tracking setup.",
+        "Full-Stack & Backend Engineer — FEFO allocation engine, atomic MongoDB Session transactions, purchase-order validation, and JWT cookie + Passport.js OAuth hierarchical RBAC.",
       outcome:
-        "The detection model stays current without manual babysitting, and every model version is traceable.",
+        "Cut simulated expiry waste by 25% on test datasets, guaranteed ledger consistency under concurrent updates, and secured 15+ REST endpoints for clinical records.",
     },
-    category: "MLOps & Security",
-    repo: "https://github.com/prakhar-bip/NetworkSecurity",
-    demo: null,
-    tech: ["MLflow", "DagsHub", "FastAPI", "MongoDB", "Docker"],
-    metric: "LIFECYCLE_DRIFT",
+    category: "Transactional Backend & Web",
+    repo: "https://github.com/prakhar-bip/AushadhSanchaya",
+    demo: "https://aushadhsanchay.onrender.com/",
+    tech: [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Passport.js OAuth",
+      "REST APIs",
+    ],
+    metric: "25%_LESS_WASTE / ATOMIC_TX",
     highlights: [
-      "Automated model retraining loops with data drift alerts.",
-      "Experiment registry and staging tracking via MLflow.",
+      "FEFO (First-Expired, First-Out) clinical inventory engine cutting simulated expiry waste by 25% with atomic MongoDB Session transactions.",
+      "Purchase-order intake validation and hierarchical RBAC (JWT cookies + Passport.js OAuth) protecting 15+ REST endpoints.",
     ],
   },
 ];
 
 export const ACHIEVEMENTS = [
   {
-    period: "Certified",
-    title: "Microsoft Certified: Azure AI Apps & Agents Developer Associate",
+    period: "Hackathon",
+    title: "Elevate Hackathon — Top 10 / 700+ Teams",
     description:
-      "Demonstrated expertise in building AI agents, multi-agent orchestration, Azure OpenAI Service integration, and generative AI application architecture.",
+      "Ranked Top 10 out of 700+ teams by building and presenting a working full-stack application prototype in 48 hours.",
+  },
+  {
+    period: "Leadership",
+    title: "Team Leadership & Technical Content",
+    description:
+      "Led a 4-member student team across 2 projects with Git branching, PR reviews, and issue tracking; publishes ML and coding tutorials on YouTube.",
+  },
+  {
+    period: "DSA",
+    title: "400+ Problems on LeetCode & CodeChef",
+    description:
+      "Solved 400+ Data Structures and Algorithms problems across arrays, trees, graphs, and dynamic programming.",
   },
   {
     period: "Certified",
-    title: "MongoDB Certified Developer",
+    title: "MongoDB Developer Certification",
     description:
-      "Validated proficiency in building high-performance document data models, transactional schemas, aggregation pipelines, and indexing strategies.",
-  },
-  {
-    period: "Certified",
-    title: "AWS Certified Cloud Practitioner Essentials",
-    description:
-      "Certified in foundational AWS cloud architecture, compute instances, security controls, containerized workloads, and cloud economics.",
-  },
-  {
-    period: "2024",
-    title: "Elevate Hackathon (Hack2Skill) — Top 10 / 700+ Teams (Top 1.4%)",
-    description:
-      "Designed and deployed Saarthi, pitching an autonomous AI co-founder platform under competitive hackathon conditions to finish in the top 1.4% of 700+ teams nationwide.",
-  },
-  {
-    period: "Continuous",
-    title: "400+ Problems Solved on LeetCode & CodeChef",
-    description:
-      "Active competitive programmer with 400+ algorithmic problems solved covering dynamic programming, graph algorithms, trees, and advanced data structures.",
+      "Certified MongoDB Developer experienced in compound indexing, atomic Session transactions, and Atlas artifact versioning.",
   },
 ];
 
 export const PHILOSOPHY = {
-  quote: "Software engineering is about building systems people can trust.",
-  subtext: "Auditability · Scalability · Fault Tolerance · Deterministic Guardrails",
+  quote: "I build software solutions that help businesses grow.",
+  subtext: "Automation · Auditability · Measurable ROI · Production Scale",
 };

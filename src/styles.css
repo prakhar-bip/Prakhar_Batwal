@@ -121,15 +121,6 @@
   }
 }
 
-@keyframes trace-sweep {
-  0% {
-    transform: translateY(-100%);
-  }
-  100% {
-    transform: translateY(400%);
-  }
-}
-
 @keyframes node-blink {
   0%,
   100% {
@@ -148,6 +139,15 @@
   to {
     opacity: 1;
     transform: translateY(0);
+  }
+}
+
+@keyframes grid-drift {
+  0% {
+    background-position: 0px 0px;
+  }
+  100% {
+    background-position: 0px 48px;
   }
 }
 
@@ -187,6 +187,28 @@
   transition: width 1.1s var(--ease-out-expo);
 }
 
+/* ---------- 2.5D Depth Primitives ---------- */
+
+.scene-25d {
+  perspective: 1100px;
+}
+
+.plane-25d {
+  transform-style: preserve-3d;
+  transition: transform 0.35s var(--ease-out-expo), border-color 0.25s ease;
+  will-change: transform;
+}
+
+.depth-layer-sm {
+  transform: translateZ(14px);
+}
+
+.hero-grid-25d {
+  transform-origin: center top;
+  transform: perspective(900px) rotateX(56deg) scale(1.35) translateY(-12%);
+  animation: grid-drift 18s linear infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -194,5 +216,9 @@
     animation-duration: 0.001ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.001ms !important;
+  }
+
+  .hero-grid-25d {
+    animation: none;
   }
 }

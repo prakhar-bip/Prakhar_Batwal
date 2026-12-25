@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { RESUMES } from "@/lib/portfolio-data";
 import { ANALYTICS_EVENTS, trackEvent } from "@/lib/analytics";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
+import { TiltSurface } from "@/components/TiltSurface";
 
 function PreviewSkeleton() {
   return (
@@ -71,26 +72,29 @@ export function ResumeViewer() {
 
   return (
     <div className="border border-border bg-background">
-      <div className="grid grid-cols-1 gap-px bg-border md:grid-cols-3">
+      <div className="grid grid-cols-1 gap-px bg-border md:grid-cols-2 lg:grid-cols-4">
         {RESUMES.map((r, i) => (
-          <div
+          <TiltSurface
             key={r.fileId}
-            className="group flex flex-col bg-background p-6 transition-colors hover:bg-surface"
+            maxTilt={4}
+            className="group flex flex-col justify-between bg-background p-6 transition-colors hover:bg-surface"
           >
-            <div className="mb-3 flex items-center gap-2 font-mono text-[10px] text-primary">
-              <span className="inline-block size-1.5 rounded-full bg-primary animate-pulse-dot" />
-              {r.code}
+            <div className="depth-layer-sm">
+              <div className="mb-3 flex items-center gap-2 font-mono text-[10px] text-primary">
+                <span className="inline-block size-1.5 rounded-full bg-primary animate-pulse-dot" />
+                {r.code}
+              </div>
+              <h3 className="mb-1 text-lg font-bold">{r.title}</h3>
+              <p className="font-mono text-xs text-muted-foreground">{r.subtext}</p>
             </div>
-            <h3 className="mb-1 text-lg font-bold">{r.title}</h3>
-            <p className="font-mono text-xs text-muted-foreground">{r.subtext}</p>
             <button
               type="button"
               onClick={() => openPreview(i)}
-              className="mt-6 inline-flex w-fit items-center bg-primary px-4 py-2 font-mono text-xs tracking-widest text-primary-foreground uppercase transition-all hover:brightness-110"
+              className="depth-layer-sm mt-6 inline-flex w-fit items-center bg-primary px-4 py-2 font-mono text-xs tracking-widest text-primary-foreground uppercase transition-all hover:brightness-110"
             >
               Preview Resume
             </button>
-          </div>
+          </TiltSurface>
         ))}
       </div>
 
@@ -126,7 +130,7 @@ export function ResumeViewer() {
               </span>
               <a
                 href={resume.downloadUrl}
-                download={resume.filename ?? "Prakhar_Batwal_Resume.pdf"}
+                download={resume.filename ?? "Prakhar_Batwal_AI_Resume.pdf"}
                 target="_blank"
                 rel="noreferrer"
                 onClick={() =>
